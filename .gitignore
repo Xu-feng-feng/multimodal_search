@@ -1,0 +1,7 @@
+*.pyc
+*.env.example
+*.env
+__pycache__/
+venv/
+.vsocde/
+.venv/
